@@ -20,7 +20,7 @@
 
 🧭 [**ai-decision-5steps**](https://github.com/wilingna/ai-decision-5steps) - 给那些没法反悔的决定。把每条路的代价摊开，选择留给你
 
-⚡ [**FLUX**](https://github.com/wilingna/ai-content-pipeline) - 七个 Agent，四个平台，一条命令。三个模型为每一稿争论，最后代码说了算
+⚡ [**FLUX**](https://github.com/wilingna/ai-content-pipeline) - 一个写，一个审，代码拍板。一条命令，写好四个平台的稿子
 
 ---
 

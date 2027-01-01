@@ -20,7 +20,7 @@ Your company's AI maturity is its weakest link, not its average. Answer seven qu
 
 🧭 [**ai-decision-5steps**](https://github.com/wilingna/ai-decision-5steps) - For the decisions you can't take back. It shows you what each path costs, then leaves the choice to you
 
-⚡ [**FLUX**](https://github.com/wilingna/ai-content-pipeline) - Seven agents, four platforms, one command. Three models argue over every draft, and code has the last word
+⚡ [**FLUX**](https://github.com/wilingna/ai-content-pipeline) - One writes, one checks, code decides. Scripts and posts for four platforms from one command
 
 ---
 
