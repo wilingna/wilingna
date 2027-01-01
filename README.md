@@ -16,7 +16,7 @@ Your company's AI maturity is its weakest link, not its average. Answer seven qu
 
 ## ⭐ Featured projects
 
-🎯 [**ai-ppt-toolkit**](https://github.com/wilingna/ai-ppt-toolkit) - Three tools, one job each. The slide workflow with 300k+ views on Xiaohongshu
+🎯 [**ai-ppt-toolkit**](https://github.com/wilingna/ai-ppt-toolkit) - Three tools, one job each. The slide workflow with 300k+ views on Xiaohongshu. [Try it](https://ai-ppt-toolkit.vercel.app/)
 
 🧭 [**ai-decision-5steps**](https://github.com/wilingna/ai-decision-5steps) - For the decisions you can't take back. It shows you what each path costs, then leaves the choice to you
 
@@ -26,7 +26,7 @@ Your company's AI maturity is its weakest link, not its average. Answer seven qu
 
 ## 🧰 More tools
 
-🎞️ [**PPTFlux**](https://github.com/wilingna/PPTFlux) - Paste your notes, present the deck. One web page, every word editable. [Try it](https://wilingna.github.io/PPTFlux/)
+🎞️ [**PPTFlux**](https://github.com/wilingna/PPTFlux) - Paste your notes, present the deck. In ink wash, Dunhuang colors, or ten other styles. [Try it](https://wilingna.github.io/PPTFlux/)
 
 🔮 [**builder-lens**](https://github.com/wilingna/builder-lens) - Everyone tells you what happened in AI. This tells you what it changes for you, or that it changes nothing
 
