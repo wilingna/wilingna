@@ -10,7 +10,7 @@ I don't have a traditional engineering background , but with the help of coding 
 
 Your company's AI maturity is its weakest link, not its average. Answer seven questions, back up your high scores with evidence, and find out what's really holding you back.
 
-🪜 [**ai-native-maturity**](https://github.com/wilingna/ai-native-maturity): A self-test in your browser. No sign-up, nothing uploaded. [Try it](https://wilingna.github.io/ai-native-maturity/?lang=en)
+🪜 [**ai-native-maturity**](https://github.com/wilingna/ai-native-maturity): A self-test in your browser. No sign-up, nothing uploaded. [Try it](https://wilingna.github.io/ai-native-maturity/)
 
 ---
 

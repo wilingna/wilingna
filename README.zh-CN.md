@@ -10,7 +10,7 @@
 
 一家公司的 AI 水平，看的是最弱的那一环，不是平均分。回答七个问题，给高分拿出证据，看清到底是什么卡住了你们。
 
-🪜 [**ai-native-maturity**](https://github.com/wilingna/ai-native-maturity)：在浏览器里自测，不用注册，不上传任何内容。[打开](https://wilingna.github.io/ai-native-maturity/)
+🪜 [**ai-native-maturity**](https://github.com/wilingna/ai-native-maturity)：在浏览器里自测，不用注册，不上传任何内容。[打开](https://wilingna.github.io/ai-native-maturity/?lang=zh)
 
 ---
 
