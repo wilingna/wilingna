@@ -10,13 +10,13 @@ I don't have a traditional engineering background , but with the help of coding 
 
 Your company's AI maturity is its weakest link, not its average. Answer seven questions, back up your high scores with evidence, and find out what's really holding you back.
 
-🪜 [**ai-native-maturity**](https://github.com/wilingna/ai-native-maturity): A self-test in your browser. No sign-up, nothing uploaded. [Try it](https://wilingna.github.io/ai-native-maturity/)
+🪜 [**ai-native-maturity**](https://github.com/wilingna/ai-native-maturity): A self-test in your browser. No sign-up, nothing uploaded.
 
 ---
 
 ## ⭐ Featured projects
 
-🎯 [**ai-ppt-toolkit**](https://github.com/wilingna/ai-ppt-toolkit) - Three tools, one job each. The slide workflow with 300k+ views on Xiaohongshu. [Try it](https://ai-ppt-toolkit.vercel.app/)
+🎯 [**ai-ppt-toolkit**](https://github.com/wilingna/ai-ppt-toolkit) - Three tools, one job each. The slide workflow with 300k+ views on Xiaohongshu.
 
 🧭 [**ai-decision-5steps**](https://github.com/wilingna/ai-decision-5steps) - For the decisions you can't take back. It shows you what each path costs, then leaves the choice to you
 
@@ -26,11 +26,11 @@ Your company's AI maturity is its weakest link, not its average. Answer seven qu
 
 ## 🧰 More tools
 
-🎞️ [**PPTFlux**](https://github.com/wilingna/PPTFlux) - Paste your notes, present the deck. In ink wash, Dunhuang colors, or ten other styles. [Try it](https://wilingna.github.io/PPTFlux/)
+🎞️ [**PPTFlux**](https://github.com/wilingna/PPTFlux) - Paste your notes, present the deck. In ink wash, Dunhuang colors, or ten other styles.
 
 🔮 [**builder-lens**](https://github.com/wilingna/builder-lens) - Everyone tells you what happened in AI. This tells you what it changes for you, or that it changes nothing
 
-📊 [**kpi-self-review**](https://github.com/wilingna/kpi-self-review) - You did the work. This helps you say so, without making anything up. [Try it](https://wilingna.github.io/kpi-self-review/)
+📊 [**kpi-self-review**](https://github.com/wilingna/kpi-self-review) - You did the work. This helps you say so, without making anything up.
 
 ---
 
