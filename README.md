@@ -1,6 +1,6 @@
 **English** · [中文](README.zh-CN.md)
 
-# 👋 Hi, I'm Wiling · 会灵那
+# 👋 Hi, I'm Wilingna
 
 I don't have a traditional engineering background , but with the help of coding agents, I've been able to turn lots of my ideas into reality.
 
